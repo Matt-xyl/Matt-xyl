@@ -22,6 +22,9 @@ These are works in progress. The public repositories below are separate learning
 | --- | --- |
 | [Tutor Skills](https://github.com/Matt-xyl/tutor-skills) | Five AI tutors and INDENGPT, with examples and a recorded behavioral pilot. |
 | [Quadrature Checks](https://github.com/Matt-xyl/quadrature-checks) | A runnable Python demo comparing numerical integration estimates with known integral values. |
+| [Backtest Xray](https://github.com/Matt-xyl/backtest-xray) | A Python CLI that checks backtests for future data in features, same-bar fills, and missing trading costs. |
+
+One example in Backtest Xray uses random prices and still gets 100% accuracy on the test set because one of the input columns contains the future return. The tool points to that column and shows how to remove it from the model inputs.
 
 ## Where I want to go next
 
