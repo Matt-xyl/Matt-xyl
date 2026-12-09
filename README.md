@@ -20,6 +20,8 @@ These are works in progress. The public repositories below are separate learning
 
 | Public project | What it contains |
 | --- | --- |
+| [Benta ba ang Solar?](https://github.com/Matt-xyl/benta-ba-ang-solar) | Offline applied-math study of Manila rooftop-solar quote bounds under Meralco nonlinear tariffs and 8,760 hourly NASA POWER observations—proving why a ₱3,000 monthly saving is impossible on a 450 kWh April 2025 bill due to the 400 kWh tariff cliff (158/180 official bills matched to the centavo; 40 tests / 188 subtests). |
+| [PH Inflation Lab](https://github.com/Matt-xyl/ph-inflation-lab) | Reproducible SQL + Excel analysis of PSA OpenSTAT monthly CPI series for Baguio City vs. Pangasinan, showing that shifting 10 percentage points of spending from housing to food flips which location had faster inflation in 10 of 95 months. |
 | [Tutor Skills](https://github.com/Matt-xyl/tutor-skills) | Five AI tutors and INDENGPT, with examples and a recorded behavioral pilot. |
 | [Quadrature Checks](https://github.com/Matt-xyl/quadrature-checks) | A runnable Python demo comparing numerical integration estimates with known integral values. |
 | [Backtest Xray](https://github.com/Matt-xyl/backtest-xray) | A Python CLI that checks backtests for future data in features, same-bar fills, and missing trading costs. |
