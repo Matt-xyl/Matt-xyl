@@ -18,13 +18,16 @@ I'm currently studying **multivariable calculus (Calculus III)** and **real anal
 
 These are works in progress. The public repositories below are separate learning and tooling projects.
 
-| Public project | What it contains |
+| Public project | A question I looked at |
 | --- | --- |
-| [Benta ba ang Solar?](https://github.com/Matt-xyl/benta-ba-ang-solar) | Offline applied-math study of Manila rooftop-solar quote bounds under Meralco nonlinear tariffs and 8,760 hourly NASA POWER observations—proving why a ₱3,000 monthly saving is impossible on a 450 kWh April 2025 bill due to the 400 kWh tariff cliff (158/180 official bills matched to the centavo; 40 tests / 188 subtests). |
-| [PH Inflation Lab](https://github.com/Matt-xyl/ph-inflation-lab) | Reproducible SQL + Excel analysis of PSA OpenSTAT monthly CPI series for Baguio City vs. Pangasinan, showing that shifting 10 percentage points of spending from housing to food flips which location had faster inflation in 10 of 95 months. |
-| [Tutor Skills](https://github.com/Matt-xyl/tutor-skills) | Five AI tutors and INDENGPT, with examples and a recorded behavioral pilot. |
-| [Quadrature Checks](https://github.com/Matt-xyl/quadrature-checks) | A runnable Python demo comparing numerical integration estimates with known integral values. |
-| [Backtest Xray](https://github.com/Matt-xyl/backtest-xray) | A Python CLI that checks backtests for future data in features, same-bar fills, and missing trading costs. |
+| [Benta ba ang Solar?](https://github.com/Matt-xyl/benta-ba-ang-solar) | Can a solar quote promise exactly ₱3,000 in savings? On the modeled 450 kWh April 2025 bill, the 400 kWh tariff step rules that amount out, even though both smaller and larger savings are possible. |
+| [PH Inflation Lab](https://github.com/Matt-xyl/ph-inflation-lab) | Which place saw faster price growth, Baguio City or Pangasinan? In 10 of 95 months, the answer reverses between two **hypothetical three-category baskets** when I shift ten percentage points from housing to food. |
+| [Quadrature Checks](https://github.com/Matt-xyl/quadrature-checks) | I compare numerical integrals with answers I can check. One narrow peak sits between all 15 sample points of an adaptive rule, so the rule reports zero estimated error even though it missed the peak. |
+| [Backtest Xray](https://github.com/Matt-xyl/backtest-xray) | A Python source checker for timing mistakes in trading simulations. One variant follows simple helpers across files; another tests whether changing later inputs changes an earlier result in a small numerical pipeline. |
+| [Peso Split](https://github.com/Matt-xyl/ph-digibank-yield-lab) | I compare savings allocations using a fixed December 2026 rate snapshot. The [calculator](https://matt-xyl.github.io/ph-digibank-yield-lab/) lets me change the cost of qualifying for a rate and see when splitting stops being worthwhile. |
+| [Login Risk Lab](https://github.com/Matt-xyl/login-risk-lab) | A two-weight logistic model and a simple rule got the same totals on ten fictional login windows. Looking at the individual rows showed where they disagreed. |
+| [SSH Log Triage](https://github.com/Matt-xyl/ssh-log-triage) | An offline log parser that points back to the lines behind a warning. The supplied examples are synthetic, and a sequence of failures followed by a success is a reason to investigate, not proof of compromise. |
+| [Tutor Skills](https://github.com/Matt-xyl/tutor-skills) | Five tutors and an independent-practice mode. A 16-response pilot checks whether the tutors follow specific requests, not whether a learner retained the material. |
 
 One example in Backtest Xray uses random prices and still gets 100% accuracy on the test set because one of the input columns contains the future return. The tool points to that column and shows how to remove it from the model inputs.
 
