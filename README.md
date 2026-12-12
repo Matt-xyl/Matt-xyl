@@ -1,4 +1,7 @@
-![Matt, signed Mat², beside a radial sinc surface with its central cross section in gold.](assets/mat-squared.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/matt-dark.png">
+  <img alt="Matt (Ματτ)" width="159" src="assets/matt-light.png">
+</picture>
 
 I'm Matt, a Grade 11 STEM student in the Philippines. I'm studying multivariable calculus and real analysis. I like to see how much of a proof I can reconstruct from a sketch. When I use AI for help with code, I try to write it again on my own.
 
