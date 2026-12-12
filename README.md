@@ -1,26 +1,25 @@
-# Hi, I'm Matt
+![Matt · Mathematics and computing. A cross section through a radial sinc surface.](assets/sinc.png)
 
-I'm a Grade 11 STEM student in the Philippines exploring mathematics, programming, and independent learning. I'm drawn to problems I can understand through pictures, structure, and proof.
+I'm a Grade 11 STEM student in the Philippines studying multivariable calculus and real analysis. I often start with a sketch. When I use AI for help, I check my understanding by reconstructing the proof or writing the code on my own.
 
-## How I work
+## Selected work
 
-My first move is usually to simplify: find the underlying model, break it into pieces I actually understand, test a hypothesis, and build back up. When I use AI tools, my real check is whether I can redraw the picture and reconstruct the proof or code on my own afterward.
+**[Numerical integration](https://github.com/Matt-xyl/quadrature-checks)**<br>
+I tested two integration rules on a cosine wave with 16 complete cycles. Its integral is zero, yet both rules give 1 on grids of 8 and 16 equal subintervals. Every sample lands on a crest.
 
-## Studying & ongoing math projects
+**[Residential solar savings in Manila](https://github.com/Matt-xyl/meralco-solar-analysis)**<br>
+I used Meralco's 2025 tariffs to calculate the range of possible savings for a household whose monthly consumption is known but whose hourly usage is unknown.
 
-I'm currently studying **multivariable calculus (Calculus III)** and **real analysis**. Ongoing independent work includes:
+**[Backtest leakage checker](https://github.com/Matt-xyl/backtest-leakage-checker)**<br>
+The example model predicts every price movement correctly on random data. The scanner traces the error to [line 19](https://github.com/Matt-xyl/backtest-leakage-checker/blob/main/examples/hall_of_shame/factor_factory.py#L19), where the inputs include the next period's return.
 
-- A restricted four-rod **Tower of Hanoi** research project.
-- A paper on how **region geometry** affects an optimal fitted parameter and its extensions.
-- Earlier unfinished notes on the **Well Rounded Relation** and mathematical notation for cause and effect.
+[Inflation data](https://github.com/Matt-xyl/ph-regional-inflation) · [Deposit calculator](https://matt-xyl.github.io/ph-deposit-calculator/) · [Login risk](https://github.com/Matt-xyl/login-risk-model)
 
-## Public highlights
+<details>
+<summary>Personal projects and study plans</summary>
 
-- **[Benta ba ang Solar?](https://github.com/Matt-xyl/benta-ba-ang-solar):** Modeling a 450 kWh April 2025 Manila household bill where the 400 kWh Meralco tariff jump makes savings both below and above ₱3,000 possible, but never exactly ₱3,000.
-- **[Quadrature Checks](https://github.com/Matt-xyl/quadrature-checks):** Comparing numerical integrals against known answers, including a narrow peak sitting between all 15 sample points of an adaptive rule.
-- **[Backtest Xray](https://github.com/Matt-xyl/backtest-xray):** A Python static/leakage checker for lookahead timing mistakes in trading simulations.
-- **[Peso Split](https://github.com/Matt-xyl/ph-digibank-yield-lab):** Comparing PH digital-bank allocations with an interactive [calculator](https://matt-xyl.github.io/ph-digibank-yield-lab/) for testing when splitting stops paying off.
+I'm working on a restricted version of the four-rod Tower of Hanoi and writing about how the shape of a region affects the value of a fitted parameter. I also have unfinished notes on the Well Rounded Relation and on notation for cause and effect.
 
-## Where I'm headed
+I plan to study complex analysis, topology, set theory and abstract algebra. I'm interested in Python, C++ and C, and eventually assembly. I'd like to publish my own mathematical work with the code behind it. One project I want to build is a robot with clamp-like arms that my software agents can control.
 
-Next up: complex analysis, topology, set theory, and abstract algebra alongside Python, C++, and C (with assembly as a longer-term curiosity). Long term, I want to turn my own mathematical ideas into clean code and papers, and eventually build a physical robot with clamp-like arms that interfaces between my software agents and the real world.
+</details>
