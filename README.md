@@ -1,17 +1,17 @@
-![Matt · Mathematics and computing. A cross section through a radial sinc surface.](assets/sinc.png)
+![Matt, signed Mat², beside a radial sinc surface with its central cross section in gold.](assets/mat-squared.png)
 
-I'm a Grade 11 STEM student in the Philippines studying multivariable calculus and real analysis. I often start with a sketch. When I use AI for help, I check my understanding by reconstructing the proof or writing the code on my own.
+I'm Matt, a Grade 11 STEM student in the Philippines. I'm studying multivariable calculus and real analysis. I like to see how much of a proof I can reconstruct from a sketch. When I use AI for help with code, I try to write it again on my own.
 
 ## Selected work
 
 **[Numerical integration](https://github.com/Matt-xyl/quadrature-checks)**<br>
-I tested two integration rules on a cosine wave with 16 complete cycles. Its integral is zero, yet both rules give 1 on grids of 8 and 16 equal subintervals. Every sample lands on a crest.
+I integrated a cosine wave over 16 complete cycles. Both Simpson's rule and the trapezoidal rule gave 1 instead of 0. With 8 or 16 equal subintervals, every sample lands on a crest.
 
 **[Residential solar savings in Manila](https://github.com/Matt-xyl/meralco-solar-analysis)**<br>
-I used Meralco's 2025 tariffs to calculate the range of possible savings for a household whose monthly consumption is known but whose hourly usage is unknown.
+Two households can each use 450 kWh in April and save different amounts with identical panels. I used Meralco's April 2025 rates to calculate the possible savings for a 2 kWp system.
 
 **[Backtest leakage checker](https://github.com/Matt-xyl/backtest-leakage-checker)**<br>
-The example model predicts every price movement correctly on random data. The scanner traces the error to [line 19](https://github.com/Matt-xyl/backtest-leakage-checker/blob/main/examples/hall_of_shame/factor_factory.py#L19), where the inputs include the next period's return.
+In the example, a classifier scores 100% on random prices. My Python checker traces the error to [line 19](https://github.com/Matt-xyl/backtest-leakage-checker/blob/main/examples/hall_of_shame/factor_factory.py#L19), where the inputs include the next period's return.
 
 [Inflation data](https://github.com/Matt-xyl/ph-regional-inflation) · [Deposit calculator](https://matt-xyl.github.io/ph-deposit-calculator/) · [Login risk](https://github.com/Matt-xyl/login-risk-model)
 
