@@ -1,4 +1,4 @@
-![Matt written as ℳ{ατ𝒯} beside a 3D plot of z = x² − y².](assets/matt-saddle.png)
+![Matt written as ℳ{ατ𝒯} beside a 3D plot of z = x² − y².](assets/matt-glow.png)
 
 I'm Matt, a Grade 11 STEM student in the Philippines. I'm studying multivariable calculus and real analysis. I like to see how much of a proof I can reconstruct from a sketch. When I use AI for help with code, I try to write it again on my own.
 
